@@ -1,6 +1,6 @@
 # Cisco Static Routing Lab
 
-![Static Routing Topology](./static_routing.webp)
+![Static Routing Topology](./Static_Routing_with%20switch.webp)
 
 ## 📌 Project Overview
 
