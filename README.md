@@ -1,6 +1,6 @@
 # Cisco Static Routing Lab
 
-![Static Routing Topology](./static_routing.webp)
+![Static Routing Topology](./static_routing.png)
 
 ## 📌 Project Overview
 
@@ -45,7 +45,7 @@ Unlike Dynamic Routing, Static Routing does not automatically discover or update
 
 ### 1. Static Routing Without Switch
 
-![Static Routing](./static_routing.webp)
+![Static Routing](./static_routing.png)
 
 ### 2. Static Routing With Switch
 
